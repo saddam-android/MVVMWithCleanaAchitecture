@@ -1,4 +1,4 @@
-# Project: Clean Architecture & MVVM Android App (`June22`)
+# Clean Architecture & MVVM Android App (`June22`)
 
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-blue.svg?logo=kotlin)](https://kotlinlang.org)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-brightgreen.svg?logo=android)](https://developer.android.com/jetpack/compose)
